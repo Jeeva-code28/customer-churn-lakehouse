@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" role="img" aria-labelledby="title desc">
+  <title id="title">Customer Churn Lakehouse: End-to-End Automated Flow Diagram</title>
+  <desc id="desc">GitHub Actions schedules or manually starts a Python Polars and Faker ingestion, which writes Parquet. DuckDB builds customer and analytics marts and checks data quality. The warehouse is committed to GitHub and served by a Streamlit dashboard.</desc>
+  <defs>
+    <linearGradient id="canvas" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F1F5F9"/></linearGradient>
+    <linearGradient id="navy" x2="0" y2="1"><stop stop-color="#26445D"/><stop offset="1" stop-color="#142B3D"/></linearGradient>
+    <linearGradient id="teal" x2="0" y2="1"><stop stop-color="#20A69B"/><stop offset="1" stop-color="#0D9488"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0F172A" flood-opacity=".16"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0 0L0 8L11 4Z" fill="#233B50"/></marker>
+    <marker id="blueArrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0 0L0 8L11 4Z" fill="#0284C7"/></marker>
+    <marker id="tealArrow" markerWidth="12" markerHeight="12" refX="10" refY="4" orient="auto"><path d="M0 0L0 8L11 4Z" fill="#0D9488"/></marker>
+    <style>
+      .heading{font:700 35px Inter,Arial,sans-serif;fill:#0F172A}.subtitle{font:22px Inter,Arial,sans-serif;fill:#475569}
+      .panel{fill:#fff;stroke:#CBD5E1;stroke-width:2}.paneltop{fill:url(#navy)}.stage{font:700 16px Inter,Arial,sans-serif;fill:#fff}
+      .head{font:700 16px Inter,Arial,sans-serif;fill:#0F172A}.body{font:14px Inter,Arial,sans-serif;fill:#1E293B}.small{font:12px Inter,Arial,sans-serif;fill:#475569}
+      .check{font:700 19px Inter,Arial,sans-serif;fill:#0D9488}.line{stroke:#233B50;stroke-width:4;fill:none;marker-end:url(#arrow)}
+      .artifact{fill:#F8FAFC;stroke:#9AAEBB;stroke-width:1.5}.icon{stroke:#233B50;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <rect width="1440" height="760" fill="url(#canvas)"/>
+  <text id="title" x="720" y="64" text-anchor="middle" class="heading">Customer Churn Lakehouse: End-to-End Automated Flow Diagram</text>
+  <text x="720" y="101" text-anchor="middle" class="subtitle">Automated data pipeline from source ingestion to interactive BI dashboard</text>
+
+  <!-- Stage labels -->
+  <g filter="url(#shadow)"><rect x="53" y="159" width="185" height="40" rx="10" fill="url(#teal)"/><rect x="290" y="159" width="205" height="40" rx="10" fill="url(#teal)"/><rect x="548" y="137" width="240" height="58" rx="10" fill="url(#teal)"/><rect x="844" y="159" width="190" height="40" rx="10" fill="url(#teal)"/><rect x="1095" y="159" width="235" height="40" rx="10" fill="url(#teal)"/></g>
+  <text x="145" y="185" text-anchor="middle" class="stage">1. Automated Trigger</text>
+  <text x="393" y="185" text-anchor="middle" class="stage">2. High-Speed Ingestion</text>
+  <text x="668" y="161" text-anchor="middle" class="stage">3. Lakehouse Transformation</text><text x="668" y="181" text-anchor="middle" class="stage">&amp; Quality Gate</text>
+  <text x="939" y="185" text-anchor="middle" class="stage">4. Warehouse Storage</text>
+  <text x="1212" y="185" text-anchor="middle" class="stage">5. Live BI Serving &amp; UI</text>
+
+  <!-- Trigger panel -->
+  <g filter="url(#shadow)"><rect x="45" y="211" width="205" height="320" rx="16" class="panel"/><path d="M61 211h173a16 16 0 0 1 16 16v14H45v-14a16 16 0 0 1 16-16Z" class="paneltop"/></g>
+  <circle cx="89" cy="284" r="19" fill="#0F172A"/><text x="89" y="291" text-anchor="middle" font-size="20" fill="#fff" font-weight="700">G</text>
+  <circle cx="147" cy="284" r="18" class="icon"/><path d="M147 273v12l8 5" class="icon"/><circle cx="147" cy="284" r="2" fill="#233B50"/>
+  <path d="M185 269h35M185 284h35M185 299h35" class="icon"/><circle cx="195" cy="269" r="5" fill="#fff" stroke="#233B50" stroke-width="3"/><circle cx="211" cy="284" r="5" fill="#fff" stroke="#233B50" stroke-width="3"/><circle cx="200" cy="299" r="5" fill="#fff" stroke="#233B50" stroke-width="3"/>
+  <text x="147" y="327" text-anchor="middle" class="head">GitHub Actions CRON</text>
+  <text x="68" y="361" class="check">✓</text><text x="91" y="359" class="body">Daily 6:00 AM IST</text><text x="91" y="378" class="body">Schedule</text>
+  <text x="68" y="416" class="check">✓</text><text x="91" y="414" class="body">Manual workflow</text><text x="91" y="433" class="body">dispatch</text>
+  <text x="68" y="471" class="check">✓</text><text x="91" y="469" class="body">Triggers daily ETL</text><text x="91" y="488" class="body">workflow</text>
+  <text x="147" y="559" text-anchor="middle" class="small">Orchestration &amp; trigger</text>
+
+  <!-- Ingestion panel -->
+  <g filter="url(#shadow)"><rect x="282" y="211" width="220" height="320" rx="16" class="panel"/><path d="M298 211h188a16 16 0 0 1 16 16v14H282v-14a16 16 0 0 1 16-16Z" class="paneltop"/></g>
+  <rect x="319" y="269" width="43" height="39" rx="8" fill="#E0F2FE"/><text x="340" y="296" text-anchor="middle" font-size="27">🐍</text>
+  <g fill="#94A3B8"><circle cx="387" cy="278" r="5"/><circle cx="397" cy="273" r="5"/><circle cx="407" cy="280" r="5"/><circle cx="417" cy="276" r="5"/><circle cx="390" cy="290" r="5"/><circle cx="401" cy="288" r="5"/><circle cx="412" cy="291" r="5"/><circle cx="423" cy="288" r="5"/></g>
+  <path d="M448 270h22l13 13v38h-35Z" fill="#EAF2F8" stroke="#233B50" stroke-width="2.5"/><path d="M470 270v14h13M457 296h17M457 304h17M457 312h14" class="icon"/>
+  <text x="392" y="342" text-anchor="middle" class="head">Python + Polars &amp; Faker</text>
+  <text x="303" y="378" class="check">✓</text><text x="326" y="376" class="body">Generates 50K+ records</text><text x="326" y="395" class="body">(SaaS subscriptions)</text>
+  <text x="303" y="430" class="check">✓</text><text x="326" y="428" class="body">Data ingestion &amp;</text><text x="326" y="447" class="body">compression</text>
+  <path d="M307 468h17l10 10v25h-27Z" fill="#F1F5F9" stroke="#233B50" stroke-width="2"/><path d="M324 468v11h10" class="icon"/>
+  <text x="343" y="482" class="body" font-weight="700">data/</text><text x="343" y="501" class="body" font-weight="700">raw_subscriptions.parquet</text>
+  <text x="392" y="559" text-anchor="middle" class="small">Parquet data lake</text>
+
+  <!-- Transform panel -->
+  <g filter="url(#shadow)"><rect x="540" y="207" width="256" height="445" rx="16" class="panel"/><path d="M556 207h224a16 16 0 0 1 16 16v14H540v-14a16 16 0 0 1 16-16Z" class="paneltop"/></g>
+  <circle cx="584" cy="269" r="21" fill="#111827"/><ellipse cx="581" cy="269" rx="8" ry="6" fill="#FDE047"/><ellipse cx="590" cy="269" rx="5" ry="6" fill="#EAB308"/>
+  <text x="615" y="264" class="head">DuckDB SQL</text><text x="615" y="284" class="head">Analytical Engine</text>
+  <rect x="568" y="306" width="200" height="46" rx="9" class="artifact"/><text x="668" y="325" text-anchor="middle" class="head">dim_customers</text><text x="668" y="342" text-anchor="middle" class="small">(Customer dimension)</text>
+  <rect x="568" y="358" width="200" height="46" rx="9" class="artifact"/><text x="668" y="377" text-anchor="middle" class="head">mart_cohort_retention</text><text x="668" y="394" text-anchor="middle" class="small">(Cohort retention matrix)</text>
+  <rect x="568" y="410" width="200" height="46" rx="9" class="artifact"/><text x="668" y="429" text-anchor="middle" class="head">mart_churn_drivers</text><text x="668" y="446" text-anchor="middle" class="small">(Revenue impact mart)</text>
+  <path d="M668 457v24" stroke="#64748B" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M668 485 730 544 668 606 606 544Z" fill="#F8FAFC" stroke="#233B50" stroke-width="2.5"/>
+  <text x="668" y="526" text-anchor="middle" class="head">Data Quality</text><text x="668" y="544" text-anchor="middle" class="small">Zero NULL IDs</text><text x="668" y="560" text-anchor="middle" class="small">Row count ≥ 50K</text><text x="668" y="576" text-anchor="middle" class="small">Valid MRR</text>
+  <path d="M728 526c27-10 31-24 49-24" fill="none" stroke="#0D9488" stroke-width="2.5" marker-end="url(#tealArrow)"/><text x="735" y="491" class="small" fill="#0D9488">Pass →</text><text x="735" y="510" class="small">Continue ETL</text>
+  <path d="M728 563c27 8 31 25 49 25" fill="none" stroke="#B45353" stroke-width="2.5"/><text x="735" y="612" class="small" fill="#B45353">Fail → stop</text>
+  <text x="668" y="680" text-anchor="middle" class="small">Transformation, modeling &amp; quality checks</text>
+
+  <!-- Warehouse panel -->
+  <g filter="url(#shadow)"><rect x="836" y="211" width="205" height="320" rx="16" class="panel"/><path d="M852 211h173a16 16 0 0 1 16 16v14H836v-14a16 16 0 0 1 16-16Z" class="paneltop"/></g>
+  <ellipse cx="897" cy="277" rx="20" ry="8" class="icon"/><path d="M877 277v31c0 5 9 9 20 9s20-4 20-9v-31M877 288c0 5 9 9 20 9s20-4 20-9M877 299c0 5 9 9 20 9s20-4 20-9" class="icon"/>
+  <circle cx="962" cy="274" r="6" fill="#233B50"/><circle cx="983" cy="302" r="6" fill="#233B50"/><circle cx="958" cy="320" r="6" fill="#233B50"/><path d="M962 280v10l19 6M960 280l-2 34" class="icon"/>
+  <text x="939" y="347" text-anchor="middle" class="head">DuckDB Warehouse</text>
+  <text x="939" y="371" text-anchor="middle" class="small">data/analytics_warehouse.duckdb</text>
+  <text x="858" y="408" class="check">✓</text><text x="881" y="406" class="body">Auto-committed by</text><text x="881" y="425" class="body">GitHub Actions bot</text>
+  <text x="858" y="459" class="check">✓</text><text x="881" y="457" class="body">Stored in repository</text><text x="881" y="476" class="body">with Parquet source</text>
+  <circle cx="868" cy="504" r="9" fill="none" stroke="#0D9488" stroke-width="2"/><path d="M868 498v7l5 3" stroke="#0D9488" stroke-width="2" fill="none"/><text x="885" y="509" class="small">Embedded analytics store</text>
+  <text x="939" y="559" text-anchor="middle" class="small">DuckDB warehouse artifact</text>
+
+  <!-- Dashboard panel -->
+  <g filter="url(#shadow)"><rect x="1087" y="211" width="250" height="320" rx="16" class="panel" stroke="#0284C7" stroke-width="3"/><path d="M1103 211h218a16 16 0 0 1 16 16v14h-250v-14a16 16 0 0 1 16-16Z" fill="#0284C7"/></g>
+  <path d="m1134 275 23-14 18 14-18 14Z" fill="#E11D48"/><path d="m1157 261 18 14-18 14 14 7 16-20-30-15Z" fill="#BE123C"/>
+  <rect x="1210" y="261" width="53" height="43" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="2"/><path d="M1210 272h53M1218 279h14v17h-14ZM1237 280h19M1237 287h19M1237 294h14" fill="none" stroke="#0284C7" stroke-width="2"/>
+  <text x="1212" y="330" text-anchor="middle" class="head">Streamlit dashboard</text><text x="1212" y="350" text-anchor="middle" class="small">Deploy app.py on Community Cloud</text>
+  <text x="1111" y="382" class="check">↗</text><text x="1135" y="380" class="body">Live deployment URL</text><text x="1135" y="399" class="small">(set after publishing)</text>
+  <rect x="1106" y="419" width="211" height="30" rx="7" class="artifact"/><text x="1120" y="439" class="body" font-weight="700">Executive overview · KPIs</text>
+  <rect x="1106" y="456" width="211" height="30" rx="7" class="artifact"/><text x="1120" y="476" class="body" font-weight="700">Cohort &amp; churn analysis</text>
+  <rect x="1106" y="493" width="211" height="30" rx="7" class="artifact"/><text x="1120" y="513" class="body" font-weight="700">Risk &amp; retention actions</text>
+  <text x="1212" y="559" text-anchor="middle" class="small">Interactive BI dashboard</text>
+
+  <!-- Main flow arrows -->
+  <line x1="250" y1="368" x2="278" y2="368" class="line"/><line x1="502" y1="368" x2="536" y2="368" class="line"/>
+  <line x1="796" y1="368" x2="829" y2="368" stroke="#0D9488" stroke-width="4" fill="none" marker-end="url(#tealArrow)"/>
+  <line x1="1041" y1="368" x2="1080" y2="368" stroke="#0284C7" stroke-width="4" fill="none" marker-end="url(#blueArrow)"/>
+
+  <!-- Footer legend -->
+  <rect x="233" y="709" width="974" height="37" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="720" y="733" text-anchor="middle" class="small"><tspan font-weight="700">Tech stack:</tspan> GitHub Actions · Python (Polars, Faker) · DuckDB · Streamlit Cloud  |  <tspan font-weight="700">Data flow:</tspan> Parquet → DuckDB → Streamlit</text>
+</svg>
